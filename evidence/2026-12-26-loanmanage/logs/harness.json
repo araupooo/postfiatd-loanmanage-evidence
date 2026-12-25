@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type82_delegatable_required_loan_id",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_lending_deps_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_mask_three_manage_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_loan_id_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_id_before_flag_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_two_flags_each_pair_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_three_flags_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_single_flag_each_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_no_flag_noop_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_universal_flag_ignored_in_popcount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_universal_flags_only_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_unknown_single_bit_mask_rejects",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_loan_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_defaulted_loan_immutable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_impaired_cannot_impair_twice",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unimpaired_cannot_unimpair",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_impaired_unimpair_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unimpaired_impair_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unimpaired_default_after_grace_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_impaired_default_after_grace_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_noop_unimpaired_or_impaired_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fully_paid_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_one_payment_remaining_boundary_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_default_before_grace_too_soon",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_default_at_grace_expiry_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_non_default_flags_not_too_soon_gated",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_broker_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_not_broker_owner_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_broker_owner_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_default_before_paid_off_and_owner",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_double_impair_before_paid_off",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_paid_off_before_too_soon",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_too_soon_before_broker_and_owner",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_missing_broker_before_owner",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "owed_to_vault_total_minus_mgmt_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_covered_min_cover_times_liquidation",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_covered_capped_by_default_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_covered_capped_by_cover_available",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_vault_broker_loan_accounting",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_vault_total_below_default_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_avail_above_total_internal_and_dust",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_impaired_clears_unrealized_loss",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "default_send_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "impair_adds_loss_sets_flag_due_moved_to_now",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "impair_due_already_expired_unchanged",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "impair_loss_limit_exceeded_and_boundary",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "unimpair_reverses_loss_restores_normal_due",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "unimpair_after_interval_due_now_plus_interval",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "unimpair_loss_below_reversal_bad_ledger_and_boundary",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dispatch_and_noop_associate",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "fbfc304873e8339beb7be52138b55eb4dfe4da9b7fa824414b458441222e6239",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
