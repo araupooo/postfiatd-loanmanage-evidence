@@ -1,0 +1,10 @@
+$ git clone pack22 clone-loanmanage
+$ cd clone-loanmanage && git rev-parse HEAD
+78f4704d0832194841151b015aaefdc26355ce43
+$ python3 evidence/2026-12-26-loanmanage/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 50/50 cases passed
+digest: fbfc304873e8339beb7be52138b55eb4dfe4da9b7fa824414b458441222e6239
+$ cmp /tmp/harness-out.json evidence/2026-12-26-loanmanage/logs/harness.json && echo JSON_BYTE_IDENTICAL
+JSON_BYTE_IDENTICAL
+CLEAN CLONE PASS
